@@ -1,5 +1,7 @@
 # Brain imaging scan inspection
 
+Project built with GitHub CoPilot
+
 ## Run
 
 From the project directory:
